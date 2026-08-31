@@ -1,0 +1,20 @@
+# Dataset
+demand_forecasting.csv
+
+# Trained models
+*.pkl
+*.joblib
+
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
